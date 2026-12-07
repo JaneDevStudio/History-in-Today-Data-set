@@ -1,5 +1,5 @@
 -- MySQL dump
--- Date: 2026-11-30 04:43:08
+-- Date: 2026-12-07 04:51:50
 
 DROP TABLE IF EXISTS history_in_today;
 CREATE TABLE history_in_today (
@@ -554,6 +554,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('01-04','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-04','births','1913年：马列托亚·塔努马菲利二世，萨摩亚終身國家元首。（2007年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-04','births','1919年：萊斯特·沃爾夫，美國民主黨前眾議院議員。（2021年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-04','births','1922年：山田風太郎，日本小說家。（2001年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('01-04','births','1927年：野口恆富，日裔美國法醫病理學家、醫師。（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-04','births','1931年：克萊奧帕·姆蘇亞，坦尚尼亞政治人物，第3任坦尚尼亞總理。（2025年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-04','births','1931年：威廉·帕特里克·迪恩，第22任澳大利亞總督。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-04','births','1932年：小林昭七，日本數學家。（2012年逝世）');
@@ -2534,8 +2535,6 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('01-16','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-16','births','2000年：徐傑，中國男籃運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-16','births','2001年：張琳艷，中國女子足球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-16','births','2002年：楊培琳，香港女演員');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('01-16','births','2004年：高愷垣，台灣地下饒舌歌手AKA kkj9i6');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('01-16','births','2004年: 王旭恩，美國神秘艦隊第一任艦長');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-16','births','2005年：一宮麗，日本女性聲優');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-16','births','2009年：羅夏恩，韓國童星');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-16','births','生年不詳：高橋信，日本男性聲優');
@@ -2947,6 +2946,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('01-19','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-19','births','1973年：王軍霞，中國男子田徑運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-19','births','1973年：湊佳苗，日本小說家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-19','births','1977年：羅伯·德萊尼，美國男演員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('01-19','births','1977年：瓦萊麗亞·加佐拉，義大利神經科學家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-19','births','1979年：石康鈞，新加坡歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-19','births','1979年：斯维特兰娜·霍尔金娜，俄罗斯体操運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('01-19','births','1980年：蔡贇，中國羽毛球運動員');
@@ -4574,6 +4574,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('02-01','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-01','births','1925年：李天民，臺灣編舞家（2007年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-01','births','1926年：薇薇安·邁爾，美國街頭攝影師（2009年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-01','births','1931年：鲍里斯·叶利钦，俄罗斯政治人物，首任俄羅斯總統（2007年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('02-01','births','1931年：马德莱娜·贝尔托，瑞士女子高山滑雪運動員（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-01','births','1935年：弗拉基米尔·阿克肖诺夫，蘇聯太空人（2024年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-01','births','1938年：乙川弘文，日本僧侶（2002年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-01','births','1939年：沃利·馮克，美國飛行員、太空人（2026年逝世）');
@@ -4874,6 +4875,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('02-03','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-03','births','1994年：和田颯，日本男子偶像團體Da-iCE成員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-03','births','1995年：土屋太鳳，日本女演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-03','births','1995年：艾米·盧·伍德，英國女演員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('02-03','births','1997年：六指淵，臺灣YouTuber');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-03','births','1997年：祖斯馬·昆特路，厄瓜多職業足球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-03','births','1999年：橋本環奈，日本女演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-03','births','1999年：弓木奈於，日本女子偶像團體乃木坂46成員');
@@ -5211,6 +5213,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('02-06','births','8
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-06','births','1465年：希皮奧內·德爾·費羅，義大利數學家（1526年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-06','births','1577年：貝亞特麗切·倩契，義大利弒父女子（1599年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-06','births','1611年：崇禎帝朱由檢，明朝皇帝（1644年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('02-06','births','1612年：安托萬·阿爾諾，法國天主教神學家、神父、哲學家、數學家（1694年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-06','births','1664年：穆斯塔法二世，鄂圖曼帝國蘇丹（1703年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-06','births','1665年：安妮女王，大不列顛王國女王（1714年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-06','births','1695年：尼古拉二世·伯努利，瑞士數學家（1726年逝世）');
@@ -6295,6 +6298,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('02-13','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-13','births','1942年：蒙蘇農多，柬埔寨電台記者');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-13','births','1944年：杰里·斯普林格，美國談話節目主持人（2023年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-13','births','1945年：西蒙·沙玛，英國歷史學家、藝評家');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('02-13','births','1946年：理查德·布盧門撒爾，美國政治人物');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-13','births','1947年：斯蒂芬·哈德利，第21任美國國家安全顧問');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-13','births','1947年：迈克·沙舍夫斯基，美國籃球教練');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-13','births','1949年：葉菊蘭，台灣政治人物');
@@ -7621,6 +7625,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1929年：阿列克謝二世，第15任莫斯科和全俄東正教大牧首（2008年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1930年：志村五郎，日本數學家（2019年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1930年：三浦公亮，日本航空航天工程師');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1931年：詹姆斯·羅素，美國物理學家、發明家（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1938年：劉太格，新加坡建築師、都市計畫師（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1943年：北大路欣也，日本演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1947年：夏奇拉·肯恩，英國女演員、模特兒');
@@ -7651,6 +7656,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1968年：韓磊，中國男歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1970年：相田翔子，日本女演員、歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1971年：鄭燦，韓國男演員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1971年：安傑拉·奧索布魯克斯，美國政治人物');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1973年：陳怡真，臺灣女演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1974年：祖鋒，中國男演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('02-23','births','1975年：永田亮子，日本女性聲優');
@@ -8519,6 +8525,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-01','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-01','births','1919年：若昂·古拉特，巴西政治人物，第24任巴西總統（1976年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-01','births','1922年：伊扎克·拉賓，以色列政治家、軍事家，第5任以色列总理（1995年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-01','births','1924年：狄克·史萊頓，美國太空人，水星計畫七人之一（1993年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('03-01','births','1926年：皮特·羅澤爾，美國體育運營官（1996年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-01','births','1927年：西奧多·德克，荷蘭數學家（2021年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-01','births','1927年：哈里·貝拉方特，牙買加裔美國男歌手（2023年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-01','births','1930年：皮埃爾·馬克斯·杜布瓦，法國作曲家（1995年逝世）');
@@ -9181,6 +9188,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','events','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','events','1665年：英國皇家學會秘書亨利·奧爾登伯格出版世界上最早的科學期刊《自然科學會報》。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1340年：岡特的約翰，英格蘭國王愛德華三世的兒子（1399年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1405年：胡安二世，卡斯蒂利亞王國國王（1454年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1470年: 唐寅，中国明代画家、文学家(1524年逝世)');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1475年：米开朗基罗，意大利雕塑家，文藝復興時期的建築師（1564年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1483年：弗朗切斯科·圭恰迪尼，義大利歷史學家、政治家（1540年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1495年：路易吉·阿拉曼尼，文藝復興時期歐洲佛羅倫斯人文主義者（1556年逝世）');
@@ -9203,6 +9211,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1909年：大岡昇平，日本小說家、評論家、翻譯家（1988年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1917年：唐納德·戴維森，美國哲學家（2003年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1917年：威爾·艾斯納，美國漫畫家、編劇、企業家（2005年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1920年: 魏巍 ，中国作家(2008年逝世)');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1924年：竹鶴威，日本企業家、威士忌釀酒師（2014年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1926年：安德烈·華依達，波蘭電影導演（2016年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1926年：阿伦·格林斯潘，美國经济学家（2026年逝世）');
@@ -9236,7 +9245,6 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1979年：關悅，中國女演員、主持人、歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1981年：張萌，中國女演員、主持人');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1982年：李岳，台灣主持人、演員、舞者');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1982年：談美琪，香港新聞從業員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1982年：妮姆拉·卡爾，印度女演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1983年：修杰楷，台灣男演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1984年：Becky，日本女演員');
@@ -9262,6 +9270,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1996年：本渡楓，日本女性聲優');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1996年：克里斯蒂安·科爾曼，美國男子田徑運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1997年：萩原農，日本女演員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1997年: 肖燕，中国女演员');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1997年：Luda，韓國女子偶像團體宇宙少女成員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1997年：布里安·阿法納多爾，波多黎各男子乒乓球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-06','births','1997年：吉野北人，日本男子團體THE RAMPAGE from EXILE TRIBE成員');
@@ -10253,7 +10262,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-14','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-14','births','1930年：鄭鴻標，馬來西亞企業家，大眾銀行創始人（2022年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-14','births','1933年：阿德爾伯特·沃爾德倫，美國陸軍狙擊手（1995年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-14','births','1933年：昆西·瓊斯，美國唱片製作人（2024年逝世）');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('03-14','births','1933年：米高·肯恩，英國男演員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('03-14','births','1933年：米高·肯恩，英國男演員（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-14','births','1934年：尤金·塞尔南，美国宇航员（2017年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-14','births','1939年：中澤啟治，日本漫畫家（2012年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-14','births','1940年：濱崎昌弘，日本足球運動員（2011年逝世）');
@@ -10976,6 +10985,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-19','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-19','births','1996年：林凱威，臺灣職業棒球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-19','births','1996年：鄧偉德，新加坡男演員、模特兒');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-19','births','1997年：郭東延，韓國男演員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('03-19','births','1997年：魯塔·美露泰，立陶宛女子游泳運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-19','births','1998年：宇野愛海，日本女演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-19','births','1998年：宮脇咲良，日本女子偶像團體HKT48前成員、韓國女子偶像團體前IZ*ONE、LE SSERAFIM成員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-19','births','2000年：袁一琦，中國女偶像，前中國女子偶像團體SNH48成員');
@@ -11730,6 +11740,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-25','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-25','births','1921年：希臘和丹麥的亞歷山德拉，希腊公主和南斯拉夫末代王后（1993年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-25','births','1924年：京町子，日本演員（2019年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-25','births','1925年：芙蘭納莉·歐康納，美國小說作家（1964年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('03-25','births','1926年：保普·拉斯洛 (拳擊運動員)，匈牙利男子拳擊運動員、连续三次获得奧運金牌拳击手。（2003年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-25','births','1928年：雷吉娜·波德斯塔尼卡，斯洛伐克天文學家（2000年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-25','births','1928年：吉姆·洛威尔，美国宇航员（2025年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-25','births','1934年：格洛麗亞·斯泰納姆，美國女權主義者、記者、活動家（2026年逝世）');
@@ -11880,6 +11891,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-26','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-26','births','1952年：天野喜孝，日本插畫家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-26','births','1952年：加里·魯夫昆，美國分子生物學家，2024年諾貝爾生理學或醫學獎得主');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-26','births','1953年：趙小蘭，美國首位華裔部長，前任美國運輸部長');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('03-26','births','1954年：金秉準，韓國政治人物（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-26','births','1954年：井上和彥，日本男性聲優');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-26','births','1954年：克萊夫·帕爾默，澳大利亞商人、政治人物');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-26','births','1956年：朴元淳，韓國政治人物，前任首爾市長（2020年逝世）');
@@ -12439,6 +12451,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('03-30','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-30','births','1979年：何嘉文，台灣女藝人');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-30','births','1979年：阿纳托利·季莫什丘克，烏克蘭職業足球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-30','births','1979年：諾拉·瓊絲，美國創作歌手、鋼琴家、鍵盤手、吉他手、演員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('03-30','births','1979年：澤尼亞·斯坦普，丹麥政治人物');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-30','births','1980年：戴心怡，台灣電視主播、舞台活動主持人');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-30','births','1981年：朴智星，韓國足球員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('03-30','births','1982年：傑森·多靈，美國男演員');
@@ -13229,6 +13242,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('04-05','births','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-05','births','2001年：都築有夢路，日本衝浪運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-05','births','2002年：伊桑·卡茨伯格，加拿大田徑運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-05','deaths','582年：尤提齊烏斯，君士坦丁堡普世牧首（512年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('04-05','deaths','902年：穆阿台迪德，阿拔斯王朝哈里發（生年不詳）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-05','deaths','1221年：飛鳥井雅經，日本平安時代至鎌倉時代公卿、歌人（1170年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-05','deaths','1711年：伊達宗贇，日本江戶時期大名（1665年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-05','deaths','1748年：劉於義，清朝川陝總督、河道總督、尚書、協辦大學士。（1675年出生）');
@@ -13344,6 +13358,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('04-06','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-06','deaths','1520年：拉斐尔·圣齐奥，意大利画家。（1483年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-06','deaths','1528年：阿尔布雷希特·丢勒，德国画家。（1471年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-06','deaths','1829年：尼尔斯·阿贝尔，挪威数学家。（1802年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('04-06','deaths','1868年：小栗忠順，日本幕末武士。（1827年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-06','deaths','1938年：罗芳珪，中华民国国民革命军将领。（1907年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-06','deaths','1963年：奧托·斯特魯維，俄裔美國天文學家。（1897年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-06','deaths','1965年：鄉原古統，日本畫家。（1887年出生）');
@@ -13519,6 +13534,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('04-08','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-08','births','1892年：理查德·诺伊特拉，奧地利裔美國建築師（1970年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-08','births','1892年：瑪麗·璧克馥，加拿大裔美國女演員、製片人、編劇（1979年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-08','births','1898年：德雷絲·紐曼，德國天主教神秘家（1962年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('04-08','births','1898年：阿希爾·范阿克，前比利時首相（1977年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-08','births','1902年：安德魯·歐文，英國探險家（1924年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-08','births','1904年：約翰·希克斯，英國經濟學家，1972年諾貝爾經濟學獎得主（1989年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-08','births','1912年：阮祿，越南武術家、越武道创始人（1960年逝世）');
@@ -13658,6 +13674,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('04-09','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-09','births','1931年：廣中平祐，日本數學家。（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-09','births','1933年：尚-保羅·貝爾蒙多，法國電影演員。（2021年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-09','births','1935年：清川元夢，日本男演員、聲優。（2022年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('04-09','births','1935年：薩瑪德·薩伊德，馬來西亞詩人、小說家。（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-09','births','1936年：瓦萊麗·索拉納斯，美國激進女性主義作家。（1988年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-09','births','1936年：迈克尔·索马雷，巴布亞紐幾內亞總理，有國父稱號。（2021年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-09','births','1938年：维克托·切尔诺梅尔金，俄羅斯政治家，曾任俄羅斯總理。（2010年逝世）');
@@ -14309,6 +14326,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('04-14','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-14','births','1964年：山崎巧，日本男性聲優');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-14','births','1964年：許峻豪，韓國男演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-14','births','1965年：松本行弘，日本電腦科學家、程式設計師');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('04-14','births','1966年：大衛·賈斯提斯，美國職業棒球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-14','births','1966年：葛瑞格·麥達克斯，美國職業棒球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-14','births','1966年：拉烏利·萊瓦蒂亞·波拉塔伊瓦奧，薩摩亞政治人物、商人');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-14','births','1967年：渡邊道明，日本漫畫家');
@@ -15381,6 +15399,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('04-22','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-22','births','1963年：肖恩·洛克，英國演員（2021年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-22','births','1964年：中田讓治，日本男性聲優、演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-22','births','1966年：杰弗里·迪恩·摩根，美國演員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('04-22','births','1966年：約爾根·佩爾森，瑞典男子乒乓球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-22','births','1967年：周立波，中國演員、主持人');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-22','births','1967年：娜格瑪·穆罕默德·馬利克，印度外交官');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-22','births','1968年：亞歷山大·奧克桑琴科，烏克蘭戰鬥機飛行員、烏克蘭英雄（2022年逝世）');
@@ -15554,6 +15573,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('04-23','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-23','deaths','1616年：印卡·加西拉索·德拉維加，麥士蒂索人作家（1539年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-23','deaths','1616年：威廉·莎士比亚，英国劇作家。（1564年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-23','deaths','1616年：塞万提斯，西班牙小说家、剧作家、诗人（1547年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('04-23','deaths','1794年：紀堯姆-克雷蒂安·德·拉穆瓦尼翁·德·馬勒澤布，法國政治家、大臣（1721年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-23','deaths','1850年：威廉·華茲華斯，英國浪漫主義詩人（1770年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-23','deaths','1896年：武训，乞讨财物兴办义学的奇人（1838年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-23','deaths','1946年：夏丏尊，中國作家，教育家。（1886年出生）');
@@ -16036,6 +16056,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('04-27','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-27','deaths','1605年：教宗良十一世，羅馬主教。（1535年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-27','deaths','1794年：詹姆斯·布鲁斯，蘇格蘭探險家、外交官、古物學家。（1730年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-27','deaths','1871年：西吉斯蒙德·塔爾貝格，奧地利鋼琴家、作曲家。（1812年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('04-27','deaths','1880年：約翰·P·奧德威，美國醫生、作曲家、商人、政治家。（1824年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-27','deaths','1902年：朱利葉斯·斯特林·莫頓，美國農業部長，美國植樹節創辦者。（1832年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-27','deaths','1915年：亚历山大·斯克里亚宾，俄国作曲家、钢琴家。（1872年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('04-27','deaths','1919年：前島密，日本政治家，日本郵政之父。（1835年出生）');
@@ -17035,6 +17056,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('05-06','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-06','births','1915年：奧森·威爾斯，美國電影導演、編剧、演員（1985年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-06','births','1915年：白修德，美國新聞記者、歷史學家、小說家（1986年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-06','births','1916年：羅伯特·H·迪克，美國物理學家（1997年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('05-06','births','1918年：扎耶德·本·苏丹·阿勒纳哈扬，阿拉伯聯合大公國政治人物，首任阿拉伯聯合大公國總統（2004年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-06','births','1920年：卡米塞塞·马拉，斐濟政治人物，首任斐濟總理及第2任斐濟總統（2004年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-06','births','1929年：保罗·劳特伯，美国化学家（2007年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-06','births','1931年：威利·梅斯，美國職業棒球運動員（2024年逝世）');
@@ -18525,6 +18547,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('05-18','births','�
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-18','deaths','526年：教宗若望一世，羅馬主教。（470年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-18','deaths','1403年：陳顯，明朝官員。（1338年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-18','deaths','1526年：後柏原天皇，日本第104代天皇。（1464年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('05-18','deaths','1675年：雅克·馬凱特，法國耶穌會傳教士。（1637年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-18','deaths','1799年：皮埃爾·博馬舍，法國劇作家。（1732年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-18','deaths','1812年：約翰·貝林罕，英国商人，刺殺首相斯賓塞·珀西瓦爾，成為历史上唯一一位成功刺殺英国首相的刺客。（1759年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-18','deaths','1909年：乔治·梅瑞狄斯，英國詩人、小說家。（1828年出生）');
@@ -19576,6 +19599,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('05-27','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-27','deaths','1942年：陈独秀，中国共产党创始人之一（1879年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-27','deaths','1949年：馬丁·克努森，丹麥物理學家（1871年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-27','deaths','1951年：托馬斯·布萊梅，澳大利亞陸軍元帥（1884年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('05-27','deaths','1953年：傑西·柏基特，美國職業棒球運動員（1868年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-27','deaths','1960年：詹姆斯·蒙哥马利·弗拉格，美國藝術家、插畫家（1877年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-27','deaths','1964年：贾瓦哈拉尔·尼赫鲁，现代印度的缔造者之一，前印度总理（1889年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-27','deaths','1983年：許聰敏，台灣實業家、企業家、政治人物、慈善家（1893年出生）');
@@ -19976,7 +20000,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('05-30','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-30','deaths','2025年：方剛，香港男演員（1947年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-30','deaths','2026年：凱利·柯蒂斯，美國女演員（1956年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','events','前1279年：拉美西斯二世接替塞提一世成為古埃及法老，也是新王國時期最後強盛的年代。');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','events','455年：西羅馬帝國統治者佩特羅尼烏斯·馬克西穆斯在汪達爾軍隊攻陷羅馬（英语：Sack of Rome (455)）之前逃離羅馬時，被暴民用石頭砸死。');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','events','455年：西羅馬帝國統治者佩特羅尼烏斯·馬克西穆斯在汪達爾軍隊攻陷羅馬之前逃離羅馬時，被暴民用石頭砸死。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','events','1215年：蒙古帝国军队攻入金朝以前的首都中都，中都留守完顏承暉（完颜福兴）服毒自杀，为避蒙古军锋芒，1214年金宣宗将首都从中都迁到了河南汴京。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','events','1223年：蒙古帝國征戰軍隊在卡利奇克河附近成功擊敗由基輔羅斯、加利西亞和欽察組成的聯軍。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','events','1468年：樞機貝薩里翁宣布向威尼斯共和國捐贈746部希臘文和拉丁文古抄本，成立聖馬可圖書館。');
@@ -20093,7 +20117,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','deaths','2012年：林俊德，中国爆炸力学与核试验工程专家（1938年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','deaths','2012年：石松，臺灣艺人（1944年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','deaths','2018年：林燕妮，香港作家（1943年出生）');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','deaths','2022年：戴夫·史密斯，美國工程師、音樂家，合成器品牌Sequential（英语：Sequential (company)）創辦人（1950年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','deaths','2022年：戴夫·史密斯，美國工程師、音樂家，合成器品牌Sequential創辦人（1950年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','deaths','2023年：阿米太·愛茲安尼，以色列裔美國社會學家（1929年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','deaths','2023年：塞爾吉奧·卡爾德隆，墨西哥裔美國男演員（1945年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('05-31','deaths','2025年：斯坦利·費希爾，美國經濟學家（1943年出生）');
@@ -20104,6 +20128,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('06-01','events','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-01','events','1796年：田納西州成為美國的第16個州。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-01','events','1831年：英國探險家詹姆斯·克拉克·羅斯率領的探險隊首次在布西亞半島發現地磁北極。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-01','events','1879年：在英国军队就任军官的法国波拿巴王朝继承人拿破仑四世在祖鲁战争中遭遇突袭杀害。');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('06-01','births','1637年：雅克·馬凱特，法國耶穌會傳教士（1675年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-01','births','1673年：路易絲·弗朗索瓦絲·德·波旁，法国孔代亲王妃（1743年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-01','births','1796年：尼古拉·卡諾，法國物理學家，热力学之父（1832年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-01','births','1801年：楊百翰，美國宗教領袖、政治家、殖民者（1877年逝世）');
@@ -20458,6 +20483,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('06-03','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-03','deaths','1963年：教宗若望二十三世，羅馬主教（1881年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-03','deaths','1967年：亞瑟·泰德，英國皇家空軍元帥，第一代泰德男爵（1890年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-03','deaths','1969年：许光达，中國人民解放軍大將（1908年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('06-03','deaths','1974年：海因茨·霍普夫，德國數學家（1894年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-03','deaths','1975年：佐藤榮作，日本政治人物，第61－63任內閣總理大臣，1974年諾貝爾和平獎得主（1901年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-03','deaths','1987年：一圓一億，日本法學家（1911年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-03','deaths','1989年：鲁霍拉·穆萨维·霍梅尼，伊朗宗教學者、哲學家、革命家，首任伊朗最高領袖（1900年出生）');
@@ -21481,6 +21507,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('06-12','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-12','births','1956年：胡美儀，香港歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-12','births','1956年：翟敬立，臺灣數學家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-12','births','1958年：羅里·斯帕羅，美國NBA聯盟前職業籃球運動員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('06-12','births','1961年：約翰·拜艾茲，美國數學物理學家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-12','births','1962年：潘小濤，香港資深傳媒人');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-12','births','1962年：喬丹·彼得森，加拿大心理學家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-12','births','1963年：招世亮，香港配音員');
@@ -22744,6 +22771,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('06-22','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-22','births','1909年：貝阿特麗斯王女，西班牙公主（2002年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-22','births','1910年：康拉德·楚澤，德國工程師（1995年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-22','births','1918年：西西里·桑德斯，英國醫護工作者、社會工作者（2005年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('06-22','births','1922年：威廉·L·斯蒂爾曼，美國政府官員、飛行員、作家（2021年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-22','births','1932年：索拉雅·伊凡迪亞利-巴克提亞利，伊朗前皇后（2001年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-22','births','1933年：利珀爾·佩雪克，捷克指揮家（2022年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-22','births','1933年：黛安·費恩斯坦，美國政治人物，1992年起代表加利福尼亞州的美國聯邦參議員，也是舊金山首任以及至今唯一的女市長（2023年逝世）');
@@ -22860,6 +22888,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('06-23','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-23','births','1456年：丹麥的瑪格麗特，蘇格蘭王后（1486年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-23','births','1534年：织田信长，战國大名，日本战國时代的三英杰之一（1582年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-23','births','1763年：約瑟菲娜·德博阿爾內，拿破崙的第一任妻子，法蘭西第一帝國的皇后。（1814年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('06-23','births','1827年：小栗忠順，日本幕末武士（1868年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-23','births','1873年：奧古斯特·讓·巴蒂斯特·謝瓦利埃，法國植物學家、分類學家（1956年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-23','births','1889年：勒內·倫納德，法國賽車手，首屆利曼24小時耐力賽冠軍（1965年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-23','births','1889年：安娜·阿赫瑪托娃，俄羅斯詩人（1966年逝世）');
@@ -23330,6 +23359,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('06-26','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-27','events','1214年：为避蒙古军锋芒，金宣宗离开金朝首都中都，两个月后金宣宗南迁到达河南汴京，将汴京作为金朝的新首都。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-27','events','1709年：彼得大帝于波尔塔瓦会战取得决定性胜利，终结瑞典位列欧洲列强的时代。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-27','events','1743年：在奥地利王位继承战争中，英国国王乔治二世率领的军队在德廷根战役中击败法国军队。');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('06-27','births','1350年：曼努埃爾二世 (拜占庭)，拜占庭皇帝（1425年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-27','births','1462年：路易十二，法蘭西國王（1515年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-27','births','1550年：查理九世，法蘭西國王（1574年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('06-27','births','1740年：約翰·萊瑟姆，英國鳥類學家（1837年逝世）');
@@ -24278,8 +24308,9 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1333年：長崎圓喜，日本鎌倉時代武士（生年不詳）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1333年：長崎高資，日本鎌倉時代武士（生年不詳）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1333年：攝津高親，日本鎌倉時代武士、文官（生年不詳）');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1336年：楠木正成，鎌倉幕府末期到南北朝時期的著名武將（生年不詳）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1336年：楠木正成，鎌倉幕府末期到南北朝時期武將（生年不詳）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1546年：海雷丁·巴巴羅薩，鄂圖曼海盜（1478年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1742年：路易吉·圭多·格蘭迪，義大利僧侶、神父、哲學家、神學家、數學家、工程師（1671年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1815年：埃伯哈德·奥古斯特·威廉·冯·齐默尔曼，德國地理學家、動物學家（1743年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1826年：约翰·亚当斯，美國開國元勛、政治家、律師、外交官、作家，第2任美国总统（1735年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-04','deaths','1826年：托马斯·杰斐逊，美国政治人物，第3任美国总统，独立战争时期资产阶级民主派主要代表之一，反联邦党创始人（1743年出生）');
@@ -26767,6 +26798,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('07-22','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-22','deaths','1932年：范信达，加拿大发明家，电台广播发明者（1866年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-22','deaths','1932年：小弗洛倫茨·齊格菲爾德，美國百老匯戲劇製作人（1867年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-22','deaths','1932年：白泰𣞻，越南企業家（1874年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('07-22','deaths','1950年：維亞切斯拉夫·斯捷潘諾夫，蘇聯數學家（1889年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-22','deaths','1967年：卡尔·桑德堡，美国诗人（1878年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-22','deaths','1976年：莫蒂默·惠勒，英國考古學家（1890年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-22','deaths','1979年：科奇什·尚多尔，匈牙利足球运动员（1929年出生）');
@@ -27911,6 +27943,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('07-31','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-31','births','1964年：辜仲諒，臺灣企業家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-31','births','1965年：J·K·罗琳，英國女作家，著名作品《哈利波特》');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-31','births','1967年：本田美奈子，日本歌手（2005年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('07-31','births','1967年：道格·傑爾森，美國男子游泳運動員（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-31','births','1967年：岩田光央，日本男性聲優');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-31','births','1972年：張克帆，台灣男歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('07-31','births','1974年：李鐘赫，韓國男演員');
@@ -28014,6 +28047,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('08-01','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-01','births','1816年：威廉·亞爾內爾·史萊克，美國律師、軍官、政治人物（1862年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-01','births','1818年：瑪麗亞·米切爾，美國天文學家（1889年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-01','births','1819年：赫爾曼·梅爾維爾，美國小說家、散文家、詩人，代表作《白鯨記》（1891年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('08-01','births','1824年：約翰·P·奧德威，美國醫生、作曲家、商人、政治家（1880年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-01','births','1843年：羅伯特·托德·林肯，美國律師、政治人物（1926年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-01','births','1847年：安東·賴歇諾，德國鳥類學家、爬蟲兩棲類學家（1941年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-01','births','1867年：威廉·斯皮爾斯·布魯斯，蘇格蘭博物學家、海洋學家、探險家（1921年逝世）');
@@ -28396,6 +28430,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('08-04','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-04','births','1821年：路易·威登，法國时尚設計師（1892年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-04','births','1834年：約翰·維恩，英國數學家、邏輯學家、哲學家（1923年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-04','births','1859年：克努特·漢森，挪威作家，1920年諾貝爾文學獎得主（1952年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('08-04','births','1880年：維爾納·馮·弗里奇，德國將軍（1939年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-04','births','1893年：湯用彤，中國近代國學大師（1964年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-04','births','1900年：伊麗莎白·鮑斯-萊昂，英國皇太后（2002年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-04','births','1900年：田島鍋，日本超級人瑞，最後一位出生於19世紀的人類（2018年逝世）');
@@ -28756,6 +28791,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('08-07','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-07','births','1903年：路易斯·利基，英國考古學家、人類學家（1972年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-07','births','1906年：陳錦棠，香港粵劇名伶、電影演員（1981年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-07','births','1925年：M·S·斯瓦米納坦，印度遺傳學家（2023年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('08-07','births','1925年：傑克·施特羅明格，美國免疫學家（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-07','births','1934年：林毓生，臺灣思想家（2022年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-07','births','1934年：烈顯倫，香港法官');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-07','births','1936年：增岡弘，日本男性聲優、演員（2020年逝世）');
@@ -28928,6 +28964,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('08-08','births','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-08','births','2005年：劉美賢，華裔美國女子花式滑冰運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-08','births','生年不詳：中村達也，日本男姓聲優');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-08','deaths','1551年：托馬斯·德·貝蘭加，西班牙天主教會主教、探險家（1487年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('08-08','deaths','1694年：安托萬·阿爾諾，法國天主教神學家、神父、哲學家、數學家（1612年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-08','deaths','1809年：上田秋成，日本作家、歌人（1734年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-08','deaths','1811年：傅鼐，清朝大臣（1758年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-08','deaths','1827年：喬治·坎寧，前英國首相（1770年出生）');
@@ -29815,6 +29852,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('08-15','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-15','births','1965年：谷德昭，香港電影導演、編劇、演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-15','births','1965年：石丸幹二，日本男演員、歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-15','births','1966年：關淑怡，香港女歌手');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('08-15','births','1967年：立花孝志，日本政治人物、YouTuber');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-15','births','1968年：黛博拉·梅辛，美國女演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-15','births','1968年：雷光夏，台灣音樂藝術家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-15','births','1969年：鄭嘉穎，香港男演員、歌手');
@@ -31984,7 +32022,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('08-30','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-30','births','1925年：方化，中國男演員（1994年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-30','births','1929年：程抱一，華裔法國作家、詩人、書法家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-30','births','1930年：崔貞敏：韓國足球運動員（1983年逝世）');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('08-30','births','1930年：沃伦·巴菲特，美國投資家');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('08-30','births','1930年：沃伦·巴菲特，美國投資家、企業家、慈善家（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-30','births','1931年：杰克·斯威格特，美國太空人，以成功帶回阿波羅13號聞名（1982年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-30','births','1935年：席薇亞·厄爾，美國海洋生物學家、探險家、作家、演說家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('08-30','births','1937年：林建名，香港企業家（2021年逝世）');
@@ -32646,6 +32684,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('09-04','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-04','births','1850年：路易吉·卡多尔纳，義大利軍人（1928年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-04','births','1877年：卡爾利斯·烏爾馬尼斯，拉脫維亞獨立運動領袖，曾5次擔任拉脫維亞總理（1942年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-04','births','1885年：鈴木文治，日本政治家、勞工運動家（1928年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('09-04','births','1889年：維亞切斯拉夫·斯捷潘諾夫，蘇聯數學家（1950年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-04','births','1892年：达律斯·米约，猶太裔法國作曲家，六人團成員之一；20世紀產量最大的作曲家之一（1974年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-04','births','1895年：向警予，中国妇女运动领袖（1928年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-04','births','1896年：安托南·阿尔托，法國詩人（1948年逝世）');
@@ -34246,6 +34285,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('09-15','births','7
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-15','births','1254年：馬可·波羅，義大利旅行家（1324年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-15','births','1830年：波費里奧·迪亞斯，墨西哥將軍、政治家，第29任墨西哥總統（1915年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-15','births','1857年：威廉·霍華德·塔夫脱，美國政治人物，第27任美國總統（1930年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('09-15','births','1858年：夏爾·德·富高，法國天主教神父、隱士（1916年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-15','births','1879年：約瑟夫·萊昂斯，澳大利亞政治人物，第10任澳大利亞總理（1939年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-15','births','1881年：埃托雷·布加蒂，義大利汽車設計師（1947年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-15','births','1886年：幸內純一，日本漫畫家、動畫製作者（1970年逝世）');
@@ -35361,6 +35401,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('09-22','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-22','deaths','1933年：陈炯明，中國政治家、軍事家（1878年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-22','deaths','1935年：北大路實信，日本政治人物、華族（1870年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-22','deaths','1937年：尉迟凤岗，中华民国国民革命军将领（1904年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('09-22','deaths','1939年：維爾納·馮·弗里奇，德國將軍（1880年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-22','deaths','1956年：弗雷德里克·索迪，英國化學家，1921年諾貝爾化學獎得主（1877年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-22','deaths','1957年：周璇，中国电影演员，有「金嗓子」之稱（1920年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-22','deaths','1969年：亞歷山德拉斯·斯圖爾金斯基斯，立陶宛政治人物，第2任立陶宛總統（1885年出生）');
@@ -35750,6 +35791,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('09-25','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-25','births','1951年：馬克·哈米爾，美國男演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-25','births','1952年：克里斯托弗·里夫，美國電影演員、導演、作家，以超人角色聞名（2004年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-25','births','1952年：貝爾·胡克斯，美國作家、教授、女權主義者、活動家（2021年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('09-25','births','1953年：格雷戈里·米克斯，美國政治人物');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-25','births','1954年：胡安德·拉莫斯，西班牙前職業足球運動員、足球教練');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-25','births','1955年：卡爾-海因茨·鲁梅尼格，德國職業足球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('09-25','births','1956年：杰米·海纳曼，美國特效專家，《流言終結者》主持人。');
@@ -36564,6 +36606,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1207年：亨利三世，英格蘭國王。（1272年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1542年：瑪麗亞姆·薩曼尼，印度莫臥兒帝國第三任皇后。（1623年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1547年：真田昌幸，日本戰國時代軍事家、大名。（1611年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1671年：路易吉·圭多·格蘭迪，義大利僧侶、神父、哲學家、神學家、數學家、工程師。（1742年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1685年：查理六世，神聖羅馬帝國皇帝、匈牙利、波希米亞國王。（1740年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1735年：奧古斯都·亨利·菲茨羅伊，英國首相。（1811年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1754年：保羅一世，俄羅斯帝國皇帝。（1801年逝世）');
@@ -36626,6 +36669,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1971年：宋一國，韓國演員。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1972年：蕾拉·哈塔米，伊朗演員。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1975年：金宣兒，韓國演員。');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1977年：瀧川克里斯特爾，法裔日本播音員。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1978年：乌青，先鋒詩人、小說家、影像作者。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1980年：區鎮樺，前香港大埔區議會議員。（2024年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-01','births','1981年：酸酸，臺灣喜劇演員。');
@@ -37255,7 +37299,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('10-06','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-06','births','1952年：俞宗怡，香港政府官員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-06','births','1954年：朱高正，臺灣政治人物，中華社會民主黨創始人（2021年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-06','births','1954年：約翰·R·麥克尼爾，美國環境史學家、作家');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('10-06','births','1955年：阿都干尼·巴代，前任馬来西亞总检察長');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('10-06','births','1955年：阿都干尼·巴代，馬來西亞檢察官，前任馬来西亞总检察長（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-06','births','1955年：王沪宁，中國政治學家、政治人物，現任中國共產黨中央政治局常委');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-06','births','1956年：艾哈邁德·哈沙尼，突尼西亞政治人物，現任突尼西亞總理');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-06','births','1959年：賴清德，台灣政治人物，現任中華民國總統');
@@ -38321,7 +38365,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('10-13','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-13','deaths','1919年：卡爾·阿道夫·蓋勒魯普，丹麦作家，1917年諾貝爾文學獎得主（1857年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-13','deaths','1928年：德格瑪公主，俄羅斯帝國的沙皇亞歷山大三世之妻（1847年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-13','deaths','1938年：E·C·西格，美國漫畫家，《大力水手》創作者（1894年出生）');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('10-13','deaths','1941年：李叔同，法號弘一大师，中国现代画家、书法家、音乐家、戏剧家（1880年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('10-13','deaths','1942年：李叔同，法號弘一大师，中国现代画家、书法家、音乐家、戏剧家（1880年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-13','deaths','1945年：米爾頓·斯內夫利·赫爾希，美國巧克力製造商、企業家、慈善家，好時公司創辦人（1857年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-13','deaths','1946年：海倫·班尼曼，英國作家（1862年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('10-13','deaths','1952年：加斯東·巴蒂，法國戲劇導演、舞台導演、戲劇理論家（1885年出生）');
@@ -41059,6 +41103,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-02','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-02','deaths','2001年：漆侠，中国历史学家（1923年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-02','deaths','2001年：莫納·芬迪，馬來西亞歌手（1956年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-02','deaths','2002年：羅烈，香港演員和武打演員（1938年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-02','deaths','2004年：扎耶德·本·苏丹·阿勒纳哈扬，阿拉伯聯合大公國政治人物，首任阿拉伯聯合大公國總統（1918年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-02','deaths','2007年：查梅因·德拉贡，澳大利亞新聞主播（1978年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-02','deaths','2009年：郑念，美国华裔作家（1915年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-02','deaths','2009年：阿米爾·伯努利，以色列計算機科學家（1941年出生）');
@@ -43523,6 +43568,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-17','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-17','deaths','2024年：維克托·薩姆索諾夫，俄羅斯軍事人物（1941年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-17','deaths','2025年：凱斯勒雙胞胎，德國雙胞胎歌手、舞者與演員組合（1936年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-17','deaths','2025年：陳耀昌，臺灣血液疾病專家、作家、政治人物（1949年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-17','deaths','2026年：查爾斯·歐里爾，美國攝影師（1941年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-17','deaths','2026年：江夏豐，日本職業棒球運動員（1948年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-18','events','401年：西哥特人之王亚拉里克一世率军跨越阿尔卑斯山，入侵意大利。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-18','events','763年：吐蕃军入长安。');
@@ -43708,6 +43754,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-19','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-19','births','1875年：米哈伊尔·加里宁，蘇联領導人、政治家（1946年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-19','births','1875年：海勒姆·賓厄姆三世，美國學者、探險家、政治人物（1956年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-19','births','1877年：朱塞佩·沃爾庇，義大利商人、政治家（1947年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-19','births','1894年：海因茨·霍普夫，德國數學家（1971年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-19','births','1907年：石声汉，中国植物学家（1971年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-19','births','1907年：邵逸夫，香港電影製作者、娛樂業大亨（2014年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-19','births','1909年：彼得·德鲁克，奧地利作家、管理顧問（2005年逝世）');
@@ -44701,6 +44748,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-24','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-24','deaths','2023年：喬治·科恩，美國裔加拿大商人、律師（1937年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-24','deaths','2024年：葉嘉瑩，華裔加拿大詩人、漢學家（1924年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-24','deaths','2024年：科林·倫福儒，英國考古學家（1937年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-24','deaths','2026年：薩瑪德·薩伊德，馬來西亞詩人、小說家（1935年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','events','1034年：長期在位的馬爾科姆二世逝世後，鄧肯一世在未遭到馬克白反對下繼任成為蘇格蘭國王。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','events','1177年：耶路撒冷国王鲍德温四世率领的军队在蒙吉萨战役中击败萨拉丁率领的穆斯林军队。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','events','1491年：收復失地運動：《格拉納達條約（英语：Treaty of Granada (1491)）》的簽署，實際上結束了卡斯蒂利亞-阿拉貢與格拉納達酋長國之間的格拉納達戰爭。');
@@ -44743,6 +44791,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','births','1925年：艾比·斯克拉，美國數學家（2020年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','births','1926年：波爾·安德森，美國科幻小說家（2001年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','births','1941年：里亞茲·夏希，巴基斯坦伊斯蘭教作家、蘇菲派精神領袖（2001年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','births','1946年：里亞德·賽義夫，敘利亞政治異見人士、商人（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','births','1946年：何莉莉，台灣女演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','births','1950年：亞歷克西絲·賴特，澳大利亞原住民作家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','births','1951年：阿圖洛·貝雷茲-雷維特，西班牙國民作家');
@@ -44837,6 +44886,8 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','deaths','2021年：徐登志，臺灣教師（1944年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','deaths','2024年：約翰·廷尼斯伍德，英國超級人瑞（1912年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','deaths','2025年：李順載，韓國男演員（1934年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','deaths','2026年：詹姆斯·羅素，美國物理學家、發明家（1931年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','deaths','2026年：里亞德·賽義夫，敘利亞政治異見人士、商人（1946年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-25','deaths','2026年：潘國靈，香港小說家、散文家（1969年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','events','前43年：羅馬共和國的後三頭同盟由馬克·安東尼、雷比達和屋大维組成。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','events','1161年：宋金戰爭期間，南宋軍隊成功擊退試圖從采石磯橫渡長江入侵的金朝部隊。');
@@ -44883,7 +44934,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','births','1939年：馬克·馬戈利斯，美國男演員（2023年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','births','1939年：阿都拉·巴达威，馬來西亞政治人物，第5任馬來西亞首相（2025年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','births','1940年：琴櫻傑將，日本相撲力士，第53代橫綱（2007年逝世）');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','births','1941年：查爾斯·歐里爾，美國攝影師');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','births','1941年：查爾斯·歐里爾，美國攝影師（2026年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','births','1942年：鄧垂簪，越共女軍醫（1970年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','births','1944年：安斯·許特，荷蘭女子競速滑冰運動員（2025年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','births','1945年：李天命，香港哲學家、作家、詩人（2025年逝世）');
@@ -44982,6 +45033,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','deaths','2022年：弗拉基米爾·馬克伊，白俄羅斯政治人物（1958年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','deaths','2024年：榮如德，中國翻譯家（1934年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','deaths','2024年：彭添富，臺灣政治人物（1951年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-26','deaths','2026年：阿都干尼·巴代，馬來西亞檢察官，前任馬来西亞总检察長（1955年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-27','events','25年：东汉光武帝刘秀定都于雒陽。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-27','events','511年：成功佔領高盧地區的法蘭克國王克洛維一世在巴黎逝世，之後分別由4個兒子分區統治。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-27','events','602年：拜占庭皇帝莫里斯在一場軍事叛亂中遭福卡斯殺害，查士丁尼王朝結束。');
@@ -45274,6 +45326,8 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-28','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-28','deaths','2023年：查理·芒格，美国投资家（1924年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-28','deaths','2023年：德德瑪，中國女中音歌唱家（1947年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-28','deaths','2023年：莊群施，馬來西亞藝人（1986年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-28','deaths','2026年：傑克·施特羅明格，美國免疫學家（1925年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-28','deaths','2026年：道格·傑爾森，美國男子游泳運動員（1967年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-29','events','1069年：宋神宗颁布农田水利法。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-29','events','1394年：李成桂將都城從開京遷移到了漢陽，並正式命名為漢城。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-29','events','1580年：探险家法蘭西斯·德瑞克爵士完成环球航行回到英国。');
@@ -45413,7 +45467,9 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-29','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-29','deaths','2024年：簡肇棟，臺灣政治人物（1955年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-29','deaths','2025年：湯姆·史塔佩，英國劇作家（1937年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-29','deaths','2025年：西村知道，日本男性聲優（1946年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-29','deaths','2026年：野口恆富，日裔美國法醫病理學家、醫師（1927年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','events','383年：淝水之战：东晋击退前秦的攻击。');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','events','883年：阿布·阿巴斯在巴格達舉行遊行，慶祝阿巴斯王朝平定津芝叛亂。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','538年：都爾的額我略、都爾主教，高盧、羅馬史學家、基督教聖人（594年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1427年：卡齐米日四世，波蘭國王（1492年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1508年：安德烈亚·帕拉弟奥，義大利建築師（1580年逝世）');
@@ -45432,7 +45488,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1869年：古斯塔夫·达伦，瑞典物理學家，1912年諾貝爾物理學獎得主（1937年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1874年：露西·莫德·蒙哥馬利，加拿大作家，《清秀佳人》作者（1942年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1874年：温斯顿·丘吉尔，英國政治人物、作家，前任英國首相，1953年諾貝爾文學獎得主（1965年逝世）');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1877年：杉山靖憲，日本新聞記者、政治人物');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1877年：杉山靖憲，日本新聞記者、政治人物（卒年不詳）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1885年：马占山，中国抗日名将（1950年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1885年：阿爾貝特·凱塞林，德國空軍元帥，納粹德國最具指揮能力的將領之一（1960年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','1889年：埃德加·阿德里安，英國電生理學家，1932年諾貝爾生理學或医學獎得主（1977年逝世）');
@@ -45548,6 +45604,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','�
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','births','生年不詳：甲斐田幸，日本女性聲優');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','577年：齐后主高緯，北齊皇帝（556年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','1016年：剛勇者愛德蒙，英格蘭國王（988年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','1204年：伊姆雷，匈牙利及克羅埃西亞國王（1174年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','1602年：立花誾千代，日本戰國女城主（1569年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','1603年：威廉·吉尔伯特，英国物理学家（1540年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','1647年：博納文圖拉·卡瓦列里，意大利幾何學家（1598年出生）');
@@ -45588,6 +45645,9 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','2021年：喬納森·彭羅斯，英國西洋棋棋手、特級大師（1933年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','2022年：江泽民，前中华人民共和国最高领导人，曾任中共中央总书记、中国国家主席、中共中央军委主席兼中國中央軍委主席（1926年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','2023年：戴理德，英國政治人物（1953年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','2026年：马德莱娜·贝尔托，瑞士女子高山滑雪運動員（1931年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','2026年：陳順勝，臺灣醫師（1944年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('11-30','deaths','2026年：金秉準，韓國政治人物（1954年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','events','800年：由查理曼帝審理的“對教皇良三世的指控”於梵蒂冈召開。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','events','1167年：意大利北部诸城结为伦巴底联盟。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','events','1420年：百年战争：英格兰国王亨利五世占领巴黎。');
@@ -45654,6 +45714,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','1965年：馬文君，第7~11屆南投縣第一選區立法委員，南投縣埔里鎮第14~15屆鎮長，南投縣第13屆縣議員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','1966年：黃嘉智，臺灣導演');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','1966年：安德魯·亞當森，紐西蘭動畫師、電影導演、監製、編劇');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','1966年：賴瑞·沃克，美國職業棒球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','1968年：林谷珍，台灣男性配音員、詞曲創作人');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','1969年：藪內優，日本女性漫畫家');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','1970年：莎拉·席爾蔓，美國演員、歌手、製片人、作家');
@@ -45701,6 +45762,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','2000年：姜錫華，韓國男子偶像團體WEi成員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','2001年：愛子內親王，日本皇室成員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','2003年：阿里翁·伊布拉希莫维奇，科索沃裔德國職業足球運動員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','2004年：布袋百椛，日本女子偶像團體AKB48成員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','2008年：Ella Gross，韓國女子團體MEOVV成員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','births','生年不詳：本間沙智子，日本女性聲優');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','948年：源公忠，日本平安時代貴族、歌人（889年出生）');
@@ -45713,6 +45775,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','1825年：亞歷山大一世，俄羅斯帝國皇帝（1777年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','1866年：喬治·埃佛勒斯，威爾斯探險家、地理學家（1790年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','1914年：阿尔弗雷德·赛耶·马汉，美国海军军官（1840年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','1916年：夏爾·德·富高，法國天主教神父、隱士（1858年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','1928年：何塞·欧斯塔西奥·里韦拉，哥倫比亞小說家、詩人、律師（1888年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','1934年：谢尔盖·基洛夫，苏共中央书记（1886年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','1935年：伯恩哈德·施密特，德国天文学家（1879年出生）');
@@ -45745,6 +45808,8 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','2024年：木內鶴彥，日本彗星搜尋者（1954年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','2024年：伊爾克·維盧達，德國女子田徑運動員（1969年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','2025年：尼古拉·彼得蘭傑利，義大利男子網球運動員（1933年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','2026年：沃伦·巴菲特，美國投資家、企業家、慈善家（1930年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-01','deaths','2026年：米高·肯恩，英國男演員（1933年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-02','events','1244年：依諾增爵四世前往里昂參與第一次里昂公會議。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-02','events','1409年：萊比錫大學成立。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-02','events','1697年：克里斯托弗·雷恩爵士將受到倫敦大火損毀的圣保罗座堂修復完成。');
@@ -46032,6 +46097,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-03','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-03','deaths','2021年：新井满，日本作家、作曲家、歌手、攝影師、連環畫家（1946年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-03','deaths','2024年：埃卡特琳娜·萬恰，羅馬尼亞女子賽艇運動員（1954年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','events','1370年：法蘭西王國在蓬瓦蘭戰役中的兩場獨立衝突擊敗英軍，並在次年收復大量領土。');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','events','1674年：耶穌會傳教士雅克·馬凱特在密西根湖畔建立了一座傳教站，以向伊利尼韋克人傳教；該傳教站後來發展成伊利諾州芝加哥。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','events','1639年：英國天文學家傑雷米亞·霍羅克斯首次成功預測及觀察到金星凌日現象。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','events','1791年：历史上最早的周日报觀察家報创刊。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','births','1580年：鍋島勝茂，日本安土桃山時代武將、江戶時代外樣大名，佐賀藩藩主（1657年逝世）');
@@ -46041,6 +46107,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','births','1735年：約瑟夫斯·尼古勞斯·勞倫蒂，奧地利博物學家、動物學家、醫生（1805年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','births','1795年：托馬斯·卡萊爾，蘇格蘭評論家、諷刺作家、歷史學家（1881年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','births','1798年：朱爾·杜弗爾，法國政治人物，前任法國總理（1881年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','births','1868年：傑西·柏基特，美國職業棒球運動員（1953年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','births','1875年：莱纳·玛利亚·里尔克，德語詩人（1926年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','births','1875年：安尼斯·福布斯·布萊卡德，蘇格蘭醫學家、醫生（1964年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','births','1878年：米哈伊爾·亞历山德羅維奇，俄羅斯帝國大公（1918年逝世）');
@@ -46162,6 +46229,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','1990年：田島直人，日本男子田徑運動員（1912年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','1991年：伯特·T·康布斯，美國法官，前肯塔基州州長及美國聯邦第六巡迴上訴法院法官（1911年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','1992年：甘重斗，中国政治人物（1915年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','1993年：弗蘭克·扎帕，美國作曲家、創作歌手、電吉他手、唱片製作人、電影導演（1940年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','1994年：荻村伊智朗，国际乒联主席（1932年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','1994年：汉斯·米勒，德国医生（1915年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','2003年：钱仲联，中国文学研究家（1908年出生）');
@@ -46177,7 +46245,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','2024年：瓊瑤，臺灣言情小說家（1938年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','2025年：亞西爾·阿布·沙巴布，巴勒斯坦軍事人物，反哈馬斯武裝組織人民力量領袖（1993年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-04','deaths','2025年：田川洋行，日裔美國男演員（1950年出生）');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','events','1492年：欧洲航海家哥伦布率领的船队首次在伊斯帕尼奥拉岛登陆，成为首批到来的欧洲人。');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','events','1492年：欧洲航海家克里斯托弗·哥伦布率领的船队首次在伊斯帕尼奥拉岛登陆，成为首批到来的欧洲人。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','events','1650年：清朝军队结束庚寅大屠杀。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','852年：朱温，五代十国后梁开国皇帝（912年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','1377年：明惠帝朱允炆，明朝皇帝（1402年失蹤）');
@@ -46265,6 +46333,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','1982年：凱莉·希爾森，美國創作歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','1985年：窪田啓子，日本女性歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','1985年：喬許·史密斯，美國职業籃球運動員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','1985年：弗朗基·穆尼茲，美國男演員、賽車手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','1987年：羅孔柔，香港女配音員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','1989年：俞利，韓國女子偶像團體少女時代成員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','births','1989年：金藝媛，韓國歌手');
@@ -46332,6 +46401,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','deaths','2024年：葉夫根尼·韋利霍夫，俄羅斯核物理學家（1935年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','deaths','2025年：法蘭克·蓋瑞，美國後現代主義、解構主義建築師（1929年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-05','deaths','2025年：邦莫达，馬來西亞政治人物，曾任國會議員（1959年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','events','963年：良八世受祝聖為主教，並在鄂圖一世的支持下，以對立教宗之姿宣稱自己為聖座的掌權者。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','events','1060年：貝拉一世於塞克什白堡加冕為匈牙利國王。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','events','1240年：蒙古帝國軍隊成功攻破基輔羅斯首都基輔，居民遭大量殺害，全城近乎遭到摧毀。');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','events','1534年：西班牙探险家贝拉尔卡萨尔建立当今厄瓜多尔的首都基多。');
@@ -46343,6 +46413,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1421年：亨利六世，英格蘭國王（1471年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1608年：喬治·蒙克，英國軍人、政治家，第一代阿博馬爾公爵（1670年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1685年：瑪麗-阿德萊德，法蘭西王國儲妃、薩伏伊公主（1712年逝世）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1721年：紀堯姆-克雷蒂安·德·拉穆瓦尼翁·德·馬勒澤布，法國政治家、大臣（1794年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1778年：约瑟夫·路易·盖-吕萨克，法國化學家（1850年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1792年：威廉二世，尼德蘭國王（1849年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1802年：保羅-埃米爾·博塔，法國科學家（1870年逝世）');
@@ -46422,7 +46493,6 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1988年：李煒，中國歌手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1988年：島崎信長，日本男性聲優');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1988年：尼爾斯·彼得森，德國足球運動員');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1989年：金弦，中國男性配音員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1989年：榊原徹士，日本男歌手、演員、時裝模特兒');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1990年：林遣都，日本演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','births','1990年：達美拉·柏絲克，奧地利網球運動員');
@@ -46466,6 +46536,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','deaths','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','deaths','1990年：司徒志仁，香港高級警官（1923年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','deaths','1993年：唐·阿米契，美國男演員（1908年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','deaths','1995年：瑪格麗特·梅耶爾，美國天文學家（1902年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','deaths','1996年：皮特·羅澤爾，美國體育運營官（1926年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','deaths','1997年：董竹君，上海锦江饭店创办人（1900年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','deaths','2003年：钱人元，中国高分子化学家（1917年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-06','deaths','2004年：雷蒙·古塔爾斯，比利時足球教練（1921年出生）');
@@ -46532,6 +46603,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1953年：陶澤如，中國男演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1956年：拉里·伯德，美國NBA球員、教練');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1956年：馬克·羅斯頓，美國男演員');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1956年：伊薇塔·拉迪乔娃，斯洛伐克政治人物，第5任斯洛伐克總理');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1957年：李家超，香港政治人物，現任香港特別行政區行政長官');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1957年：森博嗣，日本推理小說家，代表作《全部成為F》');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1961年：林夕，香港填詞人');
@@ -46577,7 +46649,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1990年：蔣夢婕，中國女演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1990年：瑪爾特·奧爾斯布·勒伊瑟蘭，挪威女子冬季兩項運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1991年：櫻田通，日本男演員');
-INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1992年 : 蔣屹修，台中拾荒趣創辦人');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1991年：克里斯·伍德，紐西蘭職業足球運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1993年：黃嘉雯，香港女演員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1994年：羽生結弦，日本男子花式滑冰運動員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-07','births','1994年：派翠西亞·艾利森，英國女演員');
@@ -48208,6 +48280,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-18','deaths','2
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-18','deaths','2018年：吴三大，中国书法家（1933年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-18','deaths','2019年：石立善，中国人文社会科学学者（1973年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-18','deaths','2022年：西西，香港作家、編輯（1937年出生）');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-18','deaths','2024年：张艺洋，中国男演员、歌手（1990年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-18','deaths','2025年：片山虎之助，日本政治人物（1935年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-18','deaths','2025年：羅德里戈·博爾哈·塞瓦略斯，厄瓜多政治人物，第36任厄瓜多總統（1935年出生）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-18','deaths','2025年：吉姆·亨特，美國政治人物、律師（1937年出生）');
@@ -49866,6 +49939,7 @@ INSERT INTO history_in_today (monthday,type,content) VALUES ('12-30','births','1
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-30','births','1959年：濱崎博嗣，日本動畫導演');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-30','births','1961年：本·約翰遜，加拿大職業短跑選手');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-30','births','1962年：丁武，中國摇滚樂手');
+INSERT INTO history_in_today (monthday,type,content) VALUES ('12-30','births','1962年：費薩爾·曼貢達托，菲律賓商人');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-30','births','1963年：鄭錚，中國女演員（2024年逝世）');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-30','births','1963年：譚拔士，香港英籍足球員');
 INSERT INTO history_in_today (monthday,type,content) VALUES ('12-30','births','1963年：凱倫·S·林奇，美國企業家，現任CVS健康執行長');
